@@ -138,7 +138,7 @@ export default function Home() {
               <li>{profile.department}</li>
               <li>Expected graduation: {profile.graduation}</li>
               <li>
-                Research interests: algorithms, data, and intelligent systems
+                Research interests: Dynamic Programming, Statistical Machine Learning, Reinforcement Learning
               </li>
             </ul>
             <p className="profile-links">
