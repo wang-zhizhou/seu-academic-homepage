@@ -28,7 +28,7 @@ test("server-renders the academic homepage", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Your Name｜Southeast University<\/title>/i);
+  assert.match(html, /<title>Wangzhi Zhou｜Southeast University<\/title>/i);
   assert.match(html, /Recent News/);
   assert.match(html, /Research Interests/);
   assert.match(html, /Selected Projects/);
