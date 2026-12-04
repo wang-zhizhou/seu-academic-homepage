@@ -1,3 +1,5 @@
+import Motion from "./Motion";
+
 const profile = {
   name: "Wangzhi Zhou",
   englishName: "Wangzhi Zhou",
@@ -121,32 +123,55 @@ const interests = [
 
 export default function Home() {
   return (
-    <div className="academic-shell">
-      <aside className="sidebar">
-        <a className="sidebar-name" href="#home">
-          {profile.englishName}
-        </a>
-        <nav aria-label="页面导航">
-          <a href="#home">Home</a>
-          <a href="#biography">Biography</a>
-          <a href="#publications">Publications</a>
-          <a href="#research">Research</a>
-          <a href="#projects">Projects</a>
-          <a href="#honors">Honors</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <div className="sidebar-meta">
-          <p>Last updated</p>
-          <time dateTime="2026-12-04">December 2026</time>
-        </div>
-      </aside>
+    <>
+      <div className="progress-bar" aria-hidden="true" />
+      <Motion />
+      <div className="academic-shell">
+        <aside className="sidebar">
+          <div className="sidebar-inner">
+            <a className="sidebar-name" href="#home">
+              {profile.englishName}
+            </a>
+            <nav aria-label="页面导航">
+              <a href="#home" data-nav>
+                Home
+              </a>
+              <a href="#biography" data-nav>
+                Biography
+              </a>
+              <a href="#publications" data-nav>
+                Publications
+              </a>
+              <a href="#research" data-nav>
+                Research
+              </a>
+              <a href="#projects" data-nav>
+                Projects
+              </a>
+              <a href="#honors" data-nav>
+                Honors
+              </a>
+              <a href="#contact" data-nav>
+                Contact
+              </a>
+            </nav>
+            <div className="sidebar-meta">
+              <p>Last updated</p>
+              <time dateTime="2026-12-04">December 2026</time>
+            </div>
+          </div>
+        </aside>
 
-      <main className="academic-main" id="home">
-        <header className="page-heading">
-          <h1>{profile.englishName}</h1>
-        </header>
+        <main className="academic-main" id="home">
+          <header className="page-heading" data-reveal>
+            <h1>{profile.englishName}</h1>
+          </header>
 
-        <section className="profile-intro" aria-labelledby="profile-title">
+          <section
+            className="profile-intro"
+            aria-labelledby="profile-title"
+            data-reveal
+          >
           <img
             className="portrait-placeholder"
             src="./profile.jpg"
@@ -183,7 +208,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="prose-section" id="biography">
+        <section className="prose-section" id="biography" data-reveal>
           <p>
             Welcome to my homepage! I'm now a 4th undergraduate student in Southeast University. Currently, I focus mainly on dynamic programming, stochastic optimization and statistical machine learning.
             Works have been done are presented below for your reference. Continue to update...
@@ -195,43 +220,48 @@ export default function Home() {
           </p>
         </section>
         <section
-className="content-section"
-  id="publications"
-  aria-labelledby="publications-title"
->
-  <h2 id="publications-title">Publications</h2>
+          className="content-section"
+          id="publications"
+          aria-labelledby="publications-title"
+          data-reveal
+        >
+          <h2 id="publications-title">Publications</h2>
 
-  <ol className="project-list">
-    {publications.map((publication) => (
-      <li key={publication.title}>
-        <div className="project-line">
-          <strong>{publication.title}</strong>
-          <span>{publication.year}</span>
-        </div>
+          <ol className="project-list">
+            {publications.map((publication) => (
+              <li key={publication.title}>
+                <div className="project-line">
+                  <strong>{publication.title}</strong>
+                  <span>{publication.year}</span>
+                </div>
 
-        <p>{publication.authors}</p>
+                <p>{publication.authors}</p>
 
-        <p>
-          <em>{publication.venue}</em>
-        </p>
+                <p>
+                  <em>{publication.venue}</em>
+                </p>
 
-        <div className="resource-links">
-          {publication.links.map((link) => (
-            <a
-              key={link.label}
-              href={link.url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              [{link.label}]
-            </a>
-          ))}
-        </div>
-      </li>
-    ))}
-  </ol>
-</section>
-        <section className="content-section" aria-labelledby="news-title">
+                <div className="resource-links">
+                  {publication.links.map((link) => (
+                    <a
+                      key={link.label}
+                      href={link.url}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      [{link.label}]
+                    </a>
+                  ))}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+        <section
+          className="content-section"
+          aria-labelledby="news-title"
+          data-reveal
+        >
           <h2 id="news-title">Recent News</h2>
           <ul className="news-list">
             {news.map((item) => (
@@ -243,7 +273,12 @@ className="content-section"
           </ul>
         </section>
 
-        <section className="content-section" id="research" aria-labelledby="research-title">
+        <section
+          className="content-section"
+          id="research"
+          aria-labelledby="research-title"
+          data-reveal
+        >
           <h2 id="research-title">Research Interests</h2>
           <p>
             My research interests are still evolving. Currently, I am particularly
@@ -258,7 +293,12 @@ className="content-section"
           </ul>
         </section>
 
-        <section className="content-section" id="projects" aria-labelledby="projects-title">
+        <section
+          className="content-section"
+          id="projects"
+          aria-labelledby="projects-title"
+          data-reveal
+        >
           <h2 id="projects-title">Selected Projects</h2>
           <ol className="project-list">
             {projects.map((project) => (
@@ -280,7 +320,12 @@ className="content-section"
           </ol>
         </section>
 
-        <section className="content-section" id="honors" aria-labelledby="honors-title">
+        <section
+          className="content-section"
+          id="honors"
+          aria-labelledby="honors-title"
+          data-reveal
+        >
           <h2 id="honors-title">Honors &amp; Activities</h2>
           <ul>
             <li><strong>National Scholarship</strong>, Ministry of Education of the People&apos;s Republic of China, 2025.</li>
@@ -289,7 +334,12 @@ className="content-section"
           </ul>
         </section>
 
-        <section className="content-section contact-section" id="contact" aria-labelledby="contact-title">
+        <section
+          className="content-section contact-section"
+          id="contact"
+          aria-labelledby="contact-title"
+          data-reveal
+        >
           <h2 id="contact-title">Contact</h2>
           <address>
             <strong>{profile.englishName}</strong>
@@ -304,13 +354,14 @@ className="content-section"
           </address>
         </section>
 
-        <footer>
+        <footer data-reveal>
           <p>
             Page maintained by {profile.englishName}. Inspired by the clarity
             and structure of classic academic homepages.
           </p>
         </footer>
       </main>
-    </div>
+      </div>
+    </>
   );
 }

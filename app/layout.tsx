@@ -21,8 +21,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN">
-      <body>{children}</body>
+    <html lang="zh-CN" className="js">
+      <body>
+        <noscript>
+          <style>{`
+            .js [data-reveal],
+            .js [data-reveal] * {
+              opacity: 1 !important;
+              translate: none !important;
+            }
+          `}</style>
+        </noscript>
+        {children}
+      </body>
     </html>
   );
 }
