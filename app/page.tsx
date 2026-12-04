@@ -13,6 +13,32 @@ const profile = {
 const publications = [
   {
     title:
+      "A Theoretical Perspective on DDPM: The Denoising Process as an Exact Reverse-Time Diffusion",
+    authors: "Yuanqiu Mo, Wangzhi Zhou, and Soura Dasgupta",
+    venue: "arXiv preprint arXiv:2611.39256",
+    year: "2026",
+    links: [
+      {
+        label: "arXiv",
+        url: "https://arxiv.org/abs/2611.39256",
+      },
+    ],
+  },
+  {
+    title:
+      "A Globally Convergent Line-Search Quasi-Newton Method for Discounted Markov Decision Processes",
+    authors: "Wangzhi Zhou, Yuanqiu Mo, and Wenwu Yu",
+    venue: "arXiv preprint arXiv:2611.11073",
+    year: "2026",
+    links: [
+      {
+        label: "arXiv",
+        url: "https://arxiv.org/abs/2611.11073",
+      },
+    ],
+  },
+  {
+    title:
       "Finite-Time Optimal Policy Identification for the Stochastic Shortest Path Problem",
     authors: "Wangzhi Zhou, Yuanqiu Mo, and Soura Dasgupta",
     venue:
@@ -88,6 +114,9 @@ const interests = [
   {
     text: "Machine Learning: Online Learning and Probabilistic Graphical Models",
   },
+  {
+    text: "Generative AI",
+  },
 ];
 
 export default function Home() {
@@ -115,7 +144,6 @@ export default function Home() {
       <main className="academic-main" id="home">
         <header className="page-heading">
           <h1>{profile.englishName}</h1>
-          <p>{profile.name}</p>
         </header>
 
         <section className="profile-intro" aria-labelledby="profile-title">
@@ -157,7 +185,7 @@ export default function Home() {
 
         <section className="prose-section" id="biography">
           <p>
-            Welcome to my homepage! I'm now a 3rd undergraduate student in Southeast University. Currently, I focus mainly on dynamic programming, stochastic optimization and statistical machine learning.
+            Welcome to my homepage! I'm now a 4th undergraduate student in Southeast University. Currently, I focus mainly on dynamic programming, stochastic optimization and statistical machine learning.
             Works have been done are presented below for your reference. Continue to update...
           </p>
           <p>
@@ -264,7 +292,7 @@ className="content-section"
         <section className="content-section contact-section" id="contact" aria-labelledby="contact-title">
           <h2 id="contact-title">Contact</h2>
           <address>
-            <strong>{profile.name} / {profile.englishName}</strong>
+            <strong>{profile.englishName}</strong>
             <br />
             {profile.department}
             <br />
