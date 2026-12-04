@@ -6,7 +6,7 @@ const profile = {
   university: "Southeast University",
   degree: "Undergraduate",
   email: "wangzhizhou474@gmail.com",
-  github: "https://github.com/wangzhizhou-droid",
+  github: "https://github.com/wang-zhizhou",
   graduation: "2027",
 };
 
@@ -137,7 +137,7 @@ export default function Home() {
         </nav>
         <div className="sidebar-meta">
           <p>Last updated</p>
-          <time dateTime="2026-07-15">July 2026</time>
+          <time dateTime="2026-12-04">December 2026</time>
         </div>
       </aside>
 
@@ -166,7 +166,7 @@ export default function Home() {
               <li>{profile.department}</li>
               <li>Expected graduation: {profile.graduation}</li>
               <li>
-                Research interests: Dynamic Programming, Statistical Machine Learning, Reinforcement Learning
+                Research interests: Dynamic Programming, Statistical Machine Learning, Reinforcement Learning, Generative AI
               </li>
             </ul>
             <p className="profile-links">
