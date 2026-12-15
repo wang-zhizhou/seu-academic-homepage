@@ -15,8 +15,8 @@ const profile = {
 const publications = [
   {
     title:
-      "A Theoretical Perspective on DDPM: The Denoising Process as an Exact Reverse-Time Diffusion",
-    authors: "Yuanqiu Mo, Wangzhi Zhou, and Soura Dasgupta",
+      "A Theoretical Perspective on Denoisong Diffusion Probabilistic Models: The Denoising Process as an Exact Reverse-Time Diffusion",
+    authors: "Yuanqiu Mo, Wangzhi Zhou, Soura Dasgupta, and Brian D. O. Anderson",
     venue: "arXiv preprint arXiv:2611.39256",
     year: "2026",
     links: [
